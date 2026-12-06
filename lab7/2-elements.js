@@ -1,0 +1,10 @@
+'use strict';
+
+function removeElements(array, ...items) {
+  for (const item of items) {
+    const index = array.indexOf(item);
+    if (index >= 0) array.splice(index, 1);
+  }
+}
+
+module.exports = { removeElements };
